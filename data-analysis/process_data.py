@@ -2,6 +2,8 @@ import json
 import random
 from datetime import datetime, timedelta
 
+import utils.transport
+import utils.session
 def generate_sales_data():
     products = ["Laptop", "Smartphone", "Headphones", "Tablet", "Monitor", "Smartwatch"]
     regions = ["North", "South", "East", "West"]

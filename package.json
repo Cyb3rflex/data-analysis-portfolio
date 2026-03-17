@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "Full Data Analyst Portfolio Web Application",
   "scripts": {
-    "start": "concurrently \"npm run server\" \"npm run client\"",
-    "start:prod": "cd server && node index.js",
-    "build": "cd client && npm run build",
+    "start": "node init && concurrently \"npm run server\" \"npm run client\"",
+    "start:prod": "node init && cd server && node index.js",
+    "build": "node init && cd client && npm run build",
     "server": "cd server && npm start",
     "client": "cd client && npm run dev",
     "seed": "cd server && curl -X POST http://localhost:5000/api/seed",
